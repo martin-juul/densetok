@@ -1,0 +1,5 @@
+build/
+*.o
+/quickstart
+/dtk_test
+/bpe_test
